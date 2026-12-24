@@ -19,7 +19,7 @@
 :root[data-theme=dark]{color-scheme:dark}
 
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px;scroll-behavior:smooth}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
 body{margin:0;background:var(--page);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Hedvig Letters Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
 h1{font-size:clamp(38px,4.6vw,60px)}
@@ -37,11 +37,21 @@ mark{background:var(--mark);color:inherit;padding:1px 7px;border-radius:4px;-web
 .draft p{max-width:none}
 
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:99px;background:light-dark(#334851,#e8ebea);color:light-dark(#fff,#26343c);font-weight:600;text-decoration:none}
+.btn.big{min-height:58px;padding:14px 30px;font-size:19px}
 .btn:hover{background:light-dark(#20313a,#fff)}
 
 /* hero */
 .hero{position:relative;background:var(--wall)}
-header{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px;padding-block:18px}
+header{position:sticky;top:0;z-index:5;background:var(--wall)}
+header .wrap{display:flex;align-items:center;gap:16px 28px;padding-block:12px}
+header nav{margin-left:auto}
+header .btn{flex:none;min-height:46px;padding:8px 20px}
+@media(max-width:839px){
+  header nav{display:none}
+  header .wrap{justify-content:space-between}
+  header .name{font-size:19px}
+  header .btn{padding:8px 16px;font-size:16px}
+}
 .name{font:22px/1.2 "Hedvig Letters Serif",Georgia,serif;text-decoration:none}
 nav{display:flex;flex-wrap:wrap;gap:0 24px}
 nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:550;text-decoration:none}
@@ -103,5 +113,5 @@ footer .cols{display:grid;gap:40px clamp(40px,7vw,100px)}
 @media(min-width:820px){footer .cols{grid-template-columns:1fr 1fr}}
 footer h2{font-size:clamp(28px,3vw,38px);margin-bottom:16px}
 footer p+p{margin-top:12px}
-.fine{margin-top:56px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--ink) 30%,transparent);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between}
+.fine{margin-top:56px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--ink) 30%,transparent);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 32px;align-items:center;justify-content:space-between}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
