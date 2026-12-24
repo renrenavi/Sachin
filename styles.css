@@ -2,21 +2,19 @@
 @font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
 
 :root{
-  color-scheme:light dark;
-  --wall:light-dark(#d5dee0,#232f37); --floor:light-dark(#d2c1b0,#39322f); --board:light-dark(#c5b2a0,#302a28);
-  --page:light-dark(#fff,#161b1f); --ink:light-dark(#26343c,#e8ebea); --soft:light-dark(#5c6b72,#a9b5b9);
-  --deep:light-dark(#334851,#1d282e); --ondeep:#eef2f1;
-  --clay:light-dark(#b98470,#a3705f); --sand:light-dark(#c8b08a,#a8916c); --wood:light-dark(#6f5a4d,#54443b);
-  --blush:light-dark(#efe5de,#2b2624); --focus:light-dark(#8a5442,#d9a793);
-  --line:light-dark(#dde3e4,#364147); --mark:light-dark(#f5ecd0,#4b4430);
-  --sky1:light-dark(#f4efe4,#1a2430); --sky2:light-dark(#ead9c8,#38424f);
-  --hill1:light-dark(#bfcbd0,#36434e); --hill2:light-dark(#9fb0b8,#2b3741); --hill3:light-dark(#7f949e,#212b34);
-  --sun:light-dark(#fffaf0,#dcd8c8); --trim:light-dark(#f8f8f5,#6f7a7f);
-  --shaft:light-dark(#f7efdf,#6d7c88); --rug:light-dark(#5d717a,#2c3a42); --rugline:light-dark(#c3cdd0,#5d6d75);
-  --shade:light-dark(#efe3cb,#e3cda3); --glow:light-dark(#efe3cb00,#e3cda380); --glow0:light-dark(#efe3cb00,#e3cda300);
+  color-scheme:only light;
+  --wall:#d5dee0; --floor:#d2c1b0; --board:#c5b2a0;
+  --page:#fff; --ink:#26343c; --soft:#5c6b72;
+  --deep:#334851; --ondeep:#eef2f1;
+  --clay:#b98470; --sand:#c8b08a; --wood:#6f5a4d;
+  --blush:#efe5de; --focus:#8a5442;
+  --line:#dde3e4; --mark:#f5ecd0;
+  --sky1:#f4efe4; --sky2:#ead9c8;
+  --hill1:#bfcbd0; --hill2:#9fb0b8; --hill3:#7f949e;
+  --sun:#fffaf0; --trim:#f8f8f5;
+  --shaft:#f7efdf; --rug:#5d717a; --rugline:#c3cdd0;
+  --shade:#efe3cb; --glow:#efe3cb00; --glow0:#efe3cb00;
 }
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
 
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:70px;scroll-behavior:smooth}
@@ -36,9 +34,9 @@ mark{background:var(--mark);color:inherit;padding:1px 7px;border-radius:4px;-web
 .draft{background:var(--mark);font-size:14px;padding:8px 20px;text-align:center}
 .draft p{max-width:none}
 
-.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:99px;background:light-dark(#334851,#e8ebea);color:light-dark(#fff,#26343c);font-weight:600;text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:99px;background:#334851;color:#fff;font-weight:600;text-decoration:none}
 .btn.big{min-height:58px;padding:14px 30px;font-size:19px}
-.btn:hover{background:light-dark(#20313a,#fff)}
+.btn:hover{background:#20313a}
 
 /* hero */
 .hero{position:relative;background:var(--wall)}
