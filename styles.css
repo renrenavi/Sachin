@@ -1,0 +1,103 @@
+@font-face{font-family:"Hedvig Letters Serif";src:url(fonts/hedvig-letters-serif-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root{
+  color-scheme:light dark;
+  --wall:light-dark(#a9cde6,#1d3550); --floor:light-dark(#d9a77c,#4b2f33); --board:light-dark(#c8946a,#3f262b);
+  --page:light-dark(#fff,#17101a); --ink:light-dark(#3a1020,#f6e9e6); --soft:light-dark(#6d4552,#cdb3b8);
+  --wine:light-dark(#4a1428,#380e1f); --onwine:#fbe9e3;
+  --red:#ef5b3a; --redDeep:light-dark(#c9411f,#c04423);
+  --line:light-dark(#e4d3d6,#443039); --mark:light-dark(#ffe9a8,#5a4412);
+  --sky1:light-dark(#fdf1d2,#0f1c3a); --sky2:light-dark(#f9c9a0,#3d3f74);
+  --hill1:light-dark(#b7c4d9,#3a4270); --hill2:light-dark(#8aa2c4,#2a3258); --hill3:light-dark(#5f7fa8,#1c2342);
+  --sun:light-dark(#fff8e4,#f3ecd0); --trim:light-dark(#fff,#c9b9c4);
+  --shaft:light-dark(#fff3cf,#8c93c9); --glow:light-dark(0,1);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Hedvig Letters Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,4.6vw,60px)}
+h2{font-size:clamp(32px,3.6vw,46px)}
+h3{font-size:24px;line-height:1.2}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.band{padding-block:clamp(56px,8vw,112px)}
+
+/* details still needed from the doctor */
+mark{background:var(--mark);color:inherit;padding:1px 7px;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.draft{background:var(--mark);font-size:14px;padding:8px 20px;text-align:center}
+.draft p{max-width:none}
+
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:99px;background:light-dark(#4a1428,#fbe9e3);color:light-dark(#fbe9e3,#4a1428);font-weight:600;text-decoration:none}
+.btn:hover{background:var(--redDeep);color:#fff}
+.btn.light{background:#fff;color:#4a1428}
+.btn.light:hover{background:#ffe3d8;color:#4a1428}
+
+/* hero */
+.hero{position:relative;background:var(--wall)}
+header{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px;padding-block:18px}
+.name{font:22px/1.2 "Hedvig Letters Serif",Georgia,serif;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:550;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.intro{position:relative;z-index:2;display:grid;gap:22px;justify-items:start;padding-block:clamp(28px,5vw,64px) 36px}
+.intro p{font-size:19px;line-height:1.5;max-width:34ch}
+.room{display:block;width:100%;height:clamp(340px,62vw,560px)}
+@media(min-width:1080px){
+  .hero{min-height:clamp(620px,48vw,860px)}
+  .room{position:absolute;inset:0;height:100%}
+  .intro{width:min(470px,38vw);margin-left:0;padding-top:6vw}
+}
+
+/* about */
+.about{display:grid;gap:40px clamp(40px,7vw,100px);align-items:center}
+@media(min-width:820px){.about{grid-template-columns:5fr 7fr}}
+.portrait{aspect-ratio:4/5;width:100%;max-width:440px;border-radius:200px 200px 0 0;background:var(--wall);display:grid;place-items:end center;overflow:hidden;position:relative}
+.portrait svg{position:absolute;inset:0;width:100%;height:100%}
+.portrait mark{position:relative;margin-bottom:22px;font-size:15px}
+.about h2{margin-bottom:20px}
+dl{margin:32px 0 0;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--soft)} dd{margin:0}
+
+/* care */
+.care{background:var(--wine);color:var(--onwine)}
+.care ul{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:40px clamp(40px,7vw,100px)}
+@media(min-width:760px){.care ul{grid-template-columns:1fr 1fr}}
+.care li{border-top:1px solid #ffffff40;padding-top:20px}
+.care h3{font-size:clamp(25px,2.5vw,32px);margin-bottom:10px}
+.care li p{opacity:.88}
+.note{margin-top:44px;font-size:15px}
+.care mark{color:var(--ink)}
+
+/* work */
+.work article{display:grid;gap:8px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.work article:last-child{border-bottom:1px solid var(--line)}
+.work h2{margin-bottom:40px}
+@media(min-width:760px){.work article{grid-template-columns:4fr 7fr}}
+
+/* portal */
+.portal{background:var(--redDeep);color:#fff}
+.portal .top{display:grid;gap:28px 80px;align-items:end}
+@media(min-width:900px){.portal .top{grid-template-columns:7fr 5fr}}
+.portal h2{margin-bottom:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+#portal-note{flex-basis:100%;min-height:26px}
+ol{list-style:none;margin:52px 0 0;padding:0;display:grid;gap:32px}
+@media(min-width:760px){ol{grid-template-columns:repeat(3,1fr)}}
+ol li{border-top:2px solid #fff;padding-top:18px}
+ol h3{margin-bottom:8px}
+
+footer{background:var(--wall)}
+footer .cols{display:grid;gap:40px clamp(40px,7vw,100px)}
+@media(min-width:820px){footer .cols{grid-template-columns:1fr 1fr}}
+footer h2{font-size:clamp(28px,3vw,38px);margin-bottom:16px}
+footer p+p{margin-top:12px}
+.fine{margin-top:56px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--ink) 30%,transparent);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
