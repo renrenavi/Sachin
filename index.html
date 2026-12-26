@@ -2,161 +2,102 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Sachin Lal Shrestha, psychiatrist</title>
-<meta name="claude:search" content="Draft website for a psychiatrist's practice. It introduces the doctor, lists the care offered, leaves space for selected work and sends patients to an online portal for appointments. Illustrated with two armchairs in a quiet room in muted grey-blue, clay and sand. Also: doctor portfolio, practice homepage.">
+<title>Candor Psychiatry, Dr. Sacheen Lal Shrestha</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Sachin Lal Shrestha, psychiatrist. Learn about the practice and request an appointment through the secure patient portal.">
+<meta name="description" content="Candor Psychiatry is the practice of psychiatrist Dr. Sacheen Lal Shrestha. Learn about the practice and set up an appointment through the secure patient portal.">
 <!-- Remove the next line on launch day so search engines can list the site. -->
 <meta name="robots" content="noindex">
 <!-- Always show the light design, whatever theme the visitor uses. -->
 <meta name="color-scheme" content="only light">
 <meta name="darkreader-lock">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <!-- Raise the number when styles.css changes, so browsers fetch the new copy. -->
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 </head>
-<body>
+<body id="top">
 <header><div class="wrap">
-  <a class="name" href="#top">Sachin Lal Shrestha</a>
-  <nav aria-label="Main"><a href="#about">About</a><a href="#care">Care</a><a href="#work">Work</a><a href="#portal">Patient portal</a></nav>
-  <a class="btn" href="#portal">Set up an Appointment</a>
+  <a class="logo" href="#top"><img src="logo.svg" width="184" height="66" alt="Candor Psychiatry PLLC"></a>
+  <nav aria-label="Main"><a href="#how">How it works</a><a href="#care">Care</a><a href="#about">About</a><a href="#work">Work</a></nav>
+  <a class="btn" data-portal href="#book">Set up an Appointment</a>
 </div></header>
 
-<div class="hero">
-  <div class="wrap" id="top"><div class="intro">
-    <h1>Psychiatry, starting with a conversation</h1>
-    <p>Sachin Lal Shrestha is a psychiatrist seeing patients in <mark>city, state</mark>.</p>
-    <a class="btn big" href="#portal">Set up an Appointment</a>
-  </div></div>
-
-  <svg class="room" viewBox="0 0 1440 720" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Two armchairs facing each other beside a tall window, with hills outside">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient>
-      <radialGradient id="lamp"><stop offset="0" style="stop-color:var(--glow)"/><stop offset="1" style="stop-color:var(--glow0)"/></radialGradient>
-      <clipPath id="pane"><path d="M930 440V190a140 140 0 0 1 280 0V440Z"/></clipPath>
-      <g id="chair">
-        <path d="M58 232 48 300h14l16-66ZM198 232l12 68h-14l-14-66Z" style="fill:var(--wood)"/>
-        <path d="M20 52C12 4 78-14 98 34 112 74 122 120 128 178L56 204C44 150 28 100 20 52Z"/>
-        <path d="M20 52C12 4 78-14 98 34 60 20 40 44 46 92 50 130 60 170 70 199L56 204C44 150 28 100 20 52Z" fill="#000" opacity=".16"/>
-        <path d="M54 176H214q14 0 14 16v34q0 18-18 18H72q-14 0-16-18Z"/>
-        <rect x="92" y="150" width="140" height="42" rx="20"/>
-        <rect x="92" y="150" width="140" height="42" rx="20" fill="#fff" opacity=".2"/>
-        <path d="M66 122q0-20 22-20h94q24 0 24 21t-24 21h-6v98H78q-10 0-10-12Z"/>
-        <path d="M68 146h108v96H78q-10 0-10-12Z" fill="#000" opacity=".13"/>
-      </g>
-    </defs>
-    <rect y="560" width="1440" height="160" style="fill:var(--floor)"/>
-    <path d="M0 600H1440M0 652H1440" style="stroke:var(--board)" stroke-width="3"/>
-    <rect y="544" width="1440" height="18" style="fill:var(--trim)"/>
-
-    <g transform="translate(1070 458) scale(.75) translate(-1070 -458)">
-    <path d="M914 456V190a156 156 0 0 1 312 0V456Z" style="fill:var(--trim)"/>
-    <g clip-path="url(#pane)">
-      <rect x="930" y="40" width="280" height="410" fill="url(#sky)"/>
-      <circle cx="1130" cy="188" r="38" style="fill:var(--sun)"/>
-      <path d="M900 320 990 236l54 46 70-66 120 108v140H900Z" style="fill:var(--hill1)"/>
-      <path d="M900 366c60-50 110-52 160-16s100 10 170-30v140H900Z" style="fill:var(--hill2)"/>
-      <path d="M900 408c80-34 150-20 200-2s80 4 130-14v70H900Z" style="fill:var(--hill3)"/>
-    </g>
-    <path d="M1070 50V440M930 250H1210" style="stroke:var(--trim)" stroke-width="9"/>
-    <rect x="896" y="440" width="348" height="18" rx="4" style="fill:var(--trim)"/>
-    <path d="M896 458h348v8H896Z" opacity=".14"/>
-    </g>
-
-    <path d="M900 720 978 562h190L1112 720Z" style="fill:var(--shaft)" opacity=".34"/>
-    <ellipse cx="1070" cy="668" rx="350" ry="38" style="fill:var(--rug)" opacity=".9"/>
-    <ellipse cx="1070" cy="668" rx="318" ry="29" fill="none" style="stroke:var(--rugline)" stroke-width="3"/>
-
-    <circle cx="1378" cy="236" r="230" fill="url(#lamp)"/>
-    <path d="M1378 250V650" style="stroke:var(--wood)" stroke-width="7"/><ellipse cx="1378" cy="652" rx="36" ry="8" style="fill:var(--wood)"/>
-    <path d="M1346 178h64l28 84h-120Z" style="fill:var(--shade)"/><path d="M1346 178h22l-14 84h-36Z" opacity=".1"/>
-
-    <ellipse cx="868" cy="667" rx="118" ry="11" opacity=".28"/><ellipse cx="1272" cy="667" rx="118" ry="11" opacity=".28"/>
-    <use href="#chair" x="740" y="366" style="fill:var(--clay)"/>
-    <use href="#chair" transform="translate(1400 366) scale(-1 1)" style="fill:var(--sand)"/>
-
-    <ellipse cx="1070" cy="664" rx="44" ry="7" opacity=".28"/>
-    <path d="M1070 556V656M1044 660q26-14 52 0" style="stroke:var(--wood)" stroke-width="8" fill="none" stroke-linecap="round"/>
-    <ellipse cx="1070" cy="552" rx="66" ry="11" style="fill:var(--wood)"/><ellipse cx="1070" cy="548" rx="66" ry="11" fill="#97806f"/>
-    <path d="M1026 522h30v14q0 11-15 11t-15-11Z" fill="#fff"/><path d="M1026 527q-11 0-9 8t11 6" fill="none" stroke="#fff" stroke-width="4"/>
-    <path d="M1088 506q-8 24 0 40h22q8-16 0-40Z" fill="#5f7a86"/>
-    <path d="M1099 508C1096 480 1090 462 1078 446M1099 508C1100 474 1106 456 1120 436M1099 508V452" stroke="#5a6f60" stroke-width="4" fill="none"/>
-    <g fill="#7d9583"><ellipse cx="1080" cy="462" rx="7" ry="15" transform="rotate(-32 1080 462)"/><ellipse cx="1116" cy="456" rx="7" ry="16" transform="rotate(34 1116 456)"/><ellipse cx="1099" cy="446" rx="7" ry="17"/></g>
-  </svg>
-</div>
-
 <main>
-<section class="band" id="about"><div class="wrap about">
-  <div class="portrait">
-    <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="400" width="400" height="100" style="fill:var(--floor)"/><ellipse cx="200" cy="434" rx="125" ry="12" opacity=".28"/><use href="#chair" x="80" y="134" style="fill:var(--clay)"/></svg>
-    <mark>His portrait goes here</mark>
+<section class="hero"><div class="wrap">
+  <div class="intro">
+    <h1>Let’s find the end of the thread</h1>
+    <p class="big">Candor Psychiatry is the practice of Dr. Sacheen Lal Shrestha in <mark>city, state</mark>. When it all feels knotted together, we start with one piece.</p>
+    <a class="btn" data-portal href="#book">Set up an Appointment</a>
   </div>
-  <div>
-    <h2>About Dr. Shrestha</h2>
-    <p>A psychiatrist is a medical doctor who specializes in mental health. That training makes it possible to look at mood, sleep, physical health and medication together, and to build one plan around the whole person.</p>
-    <dl>
-      <div><dt>Medical school</dt><dd><mark>School and year</mark></dd></div>
-      <div><dt>Residency</dt><dd><mark>Program and year</mark></dd></div>
-      <div><dt>Certification</dt><dd><mark>Board and specialty</mark></dd></div>
-      <div><dt>Licensed in</dt><dd><mark>States</mark></dd></div>
-      <div><dt>Languages</dt><dd><mark>Languages spoken with patients</mark></dd></div>
-    </dl>
-  </div>
+  <svg class="knot" viewBox="90 60 600 540" role="img" aria-label="A tangled line that loosens into one smooth thread">
+    <circle cx="350" cy="300" r="232" fill="#d8dedc"/>
+    <path d="M448.6 458.4Q440.8 473.8 435.7 480.6Q430.6 487.4 424.5 493.2Q418.4 498.9 411.3 503.5Q404.3 508.1 396.4 511.4Q388.6 514.7 380.2 516.6Q371.7 518.5 362.8 519.1Q353.9 519.6 344.8 518.7Q335.6 517.8 326.4 515.4Q317.2 513.1 308.2 509.3Q299.1 505.5 290.4 500.3Q281.7 495.1 273.6 488.7Q265.4 482.2 258.0 474.5Q250.5 466.8 244.0 458.1Q237.5 449.3 232.0 439.6Q226.5 429.9 222.3 419.4Q218.0 408.9 215.1 397.8Q212.1 386.7 210.6 375.2Q209.1 363.6 209.0 351.9Q209.0 340.1 210.4 328.3Q211.9 316.5 214.9 304.8Q217.9 293.2 222.4 281.9Q226.8 270.6 232.8 259.8Q238.7 249.0 246.0 239.0Q253.2 228.9 261.8 219.8Q270.3 210.6 280.0 202.4Q289.6 194.3 300.2 187.3Q310.8 180.3 322.1 174.5Q333.5 168.8 345.4 164.3Q357.4 159.9 369.7 156.9Q381.9 153.8 394.4 152.2Q406.8 150.6 419.1 150.4Q431.5 150.1 443.5 151.3Q455.5 152.5 467.0 155.0Q478.5 157.5 489.2 161.2Q500.0 165.0 509.8 169.9Q519.6 174.9 528.2 180.8Q536.9 186.8 544.2 193.6Q551.6 200.5 557.5 208.1Q563.5 215.7 567.8 223.9Q572.2 232.1 574.9 240.6Q577.7 249.2 578.7 258.0Q579.8 266.8 579.1 275.6Q578.4 284.5 576.1 293.1Q573.7 301.8 569.6 310.2Q565.6 318.5 559.9 326.4Q554.3 334.2 547.1 341.4Q540.0 348.6 531.5 355.0Q522.9 361.4 513.2 366.8Q503.4 372.3 492.6 376.7Q481.8 381.1 470.2 384.4Q458.5 387.7 446.1 389.8Q433.8 391.9 421.0 392.7Q408.2 393.6 395.2 393.2Q382.1 392.8 369.1 391.2Q356.0 389.5 343.2 386.7Q330.3 383.8 317.9 379.8Q305.5 375.8 293.6 370.7Q281.8 365.6 270.7 359.6Q259.7 353.5 249.6 346.5Q239.5 339.5 230.6 331.8Q221.6 324.1 213.8 315.8Q206.1 307.4 199.6 298.6Q193.2 289.8 188.2 280.7Q183.1 271.6 179.5 262.4Q175.9 253.1 173.7 243.9Q171.6 234.6 170.8 225.5Q170.1 216.5 170.8 207.7Q171.4 198.9 173.4 190.6Q175.4 182.3 178.6 174.6Q181.8 166.9 186.1 160.0Q190.5 153.0 195.8 146.8Q201.2 140.7 207.3 135.4Q213.5 130.2 220.4 126.0Q227.2 121.7 234.6 118.5Q242.0 115.3 249.8 113.1Q257.5 111.0 265.4 109.9Q273.3 108.9 281.2 108.9Q289.1 108.9 296.8 110.0Q304.5 111.1 311.9 113.2Q319.3 115.3 326.2 118.4Q333.1 121.5 339.3 125.4Q345.6 129.3 351.1 134.1Q356.6 138.8 361.3 144.3Q365.9 149.7 369.7 155.7Q373.4 161.8 376.1 168.3Q378.8 174.8 380.5 181.6Q382.1 188.5 382.7 195.5Q383.3 202.6 382.8 209.8Q382.3 217.0 380.8 224.2Q379.2 231.3 376.7 238.4Q374.1 245.4 370.6 252.2Q367.1 259.0 362.7 265.4Q358.3 271.8 353.1 277.8Q347.9 283.8 342.0 289.3Q336.2 294.7 329.7 299.6Q323.3 304.5 316.3 308.6Q309.4 312.8 302.2 316.3Q295.0 319.8 287.5 322.5Q280.1 325.3 272.6 327.3Q265.1 329.3 257.7 330.5Q250.3 331.7 243.0 332.2Q235.8 332.6 228.9 332.4Q222.0 332.1 215.5 331.1Q209.1 330.2 203.1 328.6Q197.2 327.0 191.9 324.8Q186.6 322.6 182.0 319.8Q177.4 317.1 173.6 313.9Q169.8 310.8 166.9 307.2Q163.9 303.6 161.8 299.8Q159.7 296.0 158.5 291.9Q157.3 287.9 157.1 283.7Q156.8 279.6 157.4 275.4Q158.1 271.2 159.6 267.1Q161.1 263.0 163.5 259.0Q165.9 255.1 169.1 251.4Q172.3 247.6 176.2 244.2Q180.2 240.8 184.9 237.8Q189.5 234.8 194.8 232.2Q200.1 229.6 205.9 227.6Q211.7 225.5 218.0 224.0Q224.2 222.5 230.9 221.6Q237.5 220.7 244.4 220.4Q251.2 220.1 258.3 220.4Q265.3 220.7 272.5 221.7Q279.6 222.7 286.6 224.4Q293.7 226.0 300.7 228.3Q307.6 230.6 314.4 233.5Q321.1 236.3 327.6 239.8Q334.0 243.3 340.0 247.3Q346.1 251.3 351.7 255.8Q357.3 260.3 362.4 265.3Q367.5 270.2 372.0 275.6Q376.5 280.9 380.4 286.5Q384.3 292.1 387.5 298.0Q390.8 303.9 393.4 309.9Q395.9 315.9 397.8 322.0Q399.7 328.1 400.9 334.1Q402.1 340.2 402.6 346.2Q403.1 352.2 403.0 358.0Q402.9 363.8 402.1 369.3Q401.3 374.9 399.9 380.1Q398.6 385.3 396.7 390.1Q394.7 394.9 392.3 399.2Q389.9 403.5 387.1 407.3Q384.3 411.1 381.1 414.3Q378.0 417.5 374.5 420.0Q371.1 422.6 367.5 424.4Q363.8 426.3 360.1 427.4Q356.3 428.6 352.6 429.1Q348.8 429.5 345.1 429.2Q341.4 428.9 337.8 427.9Q334.2 426.9 330.9 425.2Q327.6 423.6 324.5 421.2Q321.5 418.8 318.9 415.8Q316.2 412.8 314.0 409.3Q311.8 405.7 310.1 401.6Q308.3 397.6 307.2 393.0Q306.0 388.5 305.4 383.6Q304.8 378.8 304.9 373.6Q304.9 368.5 305.5 363.1Q306.2 357.8 307.5 352.4Q308.8 347.0 310.7 341.6Q312.6 336.2 315.2 330.9Q317.7 325.6 320.8 320.6Q323.9 315.5 327.5 310.8Q331.2 306.1 335.3 301.8Q339.4 297.4 344.0 293.6Q348.5 289.8 353.4 286.6Q358.3 283.4 363.4 280.8Q368.5 278.2 373.9 276.3Q379.2 274.5 384.6 273.4Q390.0 272.3 395.4 272.0Q400.8 271.7 406.1 272.2Q411.3 272.7 416.4 274.0Q421.5 275.3 426.3 277.4Q431.0 279.6 435.4 282.5Q439.8 285.4 443.7 289.0Q447.5 292.7 450.9 297.0Q454.2 301.3 456.9 306.3Q459.6 311.2 461.5 316.6Q463.5 322.1 464.8 328.0Q466.0 333.8 466.4 340.0Q466.9 346.2 466.5 352.6Q466.1 359.0 464.9 365.5Q463.7 371.9 461.7 378.4Q459.7 384.8 456.8 391.0Q454.0 397.3 450.4 403.2Q446.7 409.2 442.4 414.7Q438.0 420.2 433.0 425.1Q427.9 430.1 422.3 434.4Q416.6 438.7 410.4 442.2Q404.2 445.8 397.6 448.5Q391.0 451.2 384.0 452.9Q377.0 454.7 369.8 455.5Q362.6 456.3 355.2 456.0Q347.9 455.8 340.5 454.5Q333.1 453.3 325.8 450.9Q318.5 448.6 311.5 445.2Q304.4 441.9 297.6 437.5Q290.8 433.2 284.4 427.9Q278.0 422.6 272.2 416.4Q266.3 410.3 261.0 403.3Q255.7 396.4 251.1 388.8Q246.4 381.2 242.5 373.0Q238.6 364.8 235.5 356.3Q232.3 347.7 230.0 338.8Q227.7 329.9 226.2 320.9Q224.7 311.9 224.1 302.9Q223.4 293.9 223.6 285.1Q223.8 276.3 224.7 267.7Q225.7 259.2 227.5 251.2Q229.2 243.1 231.7 235.6Q234.2 228.1 237.3 221.4Q240.4 214.6 244.1 208.6Q247.8 202.7 252.0 197.7Q256.2 192.6 260.8 188.6Q265.4 184.6 270.2 181.6Q275.1 178.6 280.2 176.8Q285.3 174.9 290.4 174.1Q295.6 173.4 300.7 173.7Q305.8 174.1 310.8 175.6Q315.8 177.0 320.5 179.5Q325.3 182.0 329.7 185.5Q334.1 189.0 338.0 193.4Q342.0 197.8 345.5 203.0Q348.9 208.2 351.8 214.0Q354.6 219.9 356.9 226.4Q359.1 232.8 360.6 239.7Q362.1 246.6 362.9 253.8Q363.7 260.9 363.7 268.2Q363.7 275.5 363.0 282.8Q362.3 290.1 360.8 297.2Q359.4 304.3 357.2 311.2Q355.0 318.0 352.2 324.4Q349.3 330.7 345.8 336.6Q342.3 342.4 338.3 347.5Q334.3 352.6 329.7 357.0Q325.2 361.4 320.3 364.9Q315.4 368.4 310.1 370.9Q304.9 373.5 299.5 375.1Q294.1 376.7 288.5 377.3Q283.0 377.9 277.5 377.5Q272.0 377.2 266.5 375.8Q261.1 374.4 255.9 372.1Q250.8 369.7 245.9 366.5Q241.0 363.3 236.5 359.2Q232.1 355.2 228.1 350.4Q224.1 345.6 220.7 340.1Q217.3 334.7 214.6 328.7Q211.8 322.7 209.7 316.3Q207.7 309.9 206.3 303.2Q205.0 296.5 204.4 289.7Q203.8 282.8 204.0 275.9Q204.2 269.1 205.2 262.3Q206.1 255.5 207.8 248.9Q209.5 242.4 212.0 236.2Q214.4 230.0 217.5 224.2Q220.7 218.4 224.4 213.2Q228.1 208.0 232.4 203.5Q236.7 198.9 241.5 195.0Q246.3 191.2 251.5 188.1Q256.7 185.0 262.2 182.7Q267.7 180.4 273.4 179.0Q279.1 177.5 284.9 176.9Q290.7 176.3 296.6 176.5Q302.4 176.8 308.2 177.8Q314.0 178.8 319.6 180.6Q325.2 182.4 330.6 184.9Q336.0 187.4 341.0 190.6Q346.0 193.7 350.6 197.5Q355.2 201.2 359.4 205.4Q363.5 209.6 367.2 214.3Q370.8 218.9 373.9 223.8Q376.9 228.7 379.4 233.8Q381.8 238.9 383.7 244.2Q385.5 249.4 386.8 254.6Q388.0 259.9 388.6 265.0Q389.2 270.2 389.3 275.1Q389.3 280.1 388.8 284.8Q388.2 289.6 387.2 294.0Q386.1 298.4 384.5 302.4Q383.0 306.4 381.0 309.9Q379.1 313.5 376.8 316.6Q374.4 319.7 371.8 322.3Q369.2 324.8 366.4 326.9Q363.5 328.9 360.5 330.5Q357.6 332.0 354.5 333.0Q351.4 334.0 348.3 334.4Q345.3 334.9 342.2 334.9Q339.2 334.9 336.3 334.5Q333.4 334.0 330.6 333.2Q327.9 332.3 325.4 331.1Q322.9 329.9 320.6 328.3Q318.4 326.8 316.5 325.1Q314.5 323.3 312.9 321.3Q311.3 319.4 310.0 317.3Q308.7 315.2 307.8 313.1Q306.9 310.9 306.3 308.8Q305.7 306.6 305.5 304.5Q305.2 302.4 305.3 300.4Q305.4 298.3 305.8 296.4Q306.2 294.6 306.8 292.8Q307.5 291.1 308.4 289.6Q309.2 288.1 310.3 286.8Q311.4 285.6 312.6 284.5Q313.9 283.5 315.2 282.7Q316.5 281.9 317.9 281.4Q319.3 280.9 320.7 280.6Q322.2 280.4 323.5 280.4Q324.9 280.3 326.3 280.5Q327.6 280.7 328.8 281.2Q330.0 281.6 331.1 282.1Q332.2 282.7 333.2 283.5Q334.1 284.2 334.9 285.0Q335.6 285.9 336.2 286.8Q336.8 287.8 337.1 288.7Q337.5 289.7 337.7 290.7Q337.8 291.7 337.8 292.7Q337.7 293.7 337.5 294.6Q337.3 295.5 336.9 296.3C289 395 470 560 640 520S900 470 1000 520" fill="none" stroke="#2f464a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
 </div></section>
 
-<section class="band care" id="care"><div class="wrap">
-  <h2>What patients can come in for</h2>
-  <ul>
-    <li><h3>Psychiatric evaluation</h3><p>A first, longer visit to talk through symptoms, history and goals, and to agree on what happens next.</p></li>
-    <li><h3>Medication management</h3><p>Choosing, adjusting or stopping medication, with regular check-ins on how it is working and any side effects.</p></li>
-    <li><h3>Ongoing follow-up</h3><p>Shorter visits that keep track of progress and change the plan when life or symptoms change.</p></li>
-    <li><h3>Working with other clinicians</h3><p>Sharing information with a therapist or primary care doctor, with the patient’s permission, so care fits together.</p></li>
-  </ul>
-  <p class="note"><mark>Sample list. Dr. Shrestha to confirm services, conditions, ages seen, and in-person or video visits.</mark></p>
-</div></section>
-
-<section class="band work" id="work"><div class="wrap">
-  <h2>Selected work</h2>
-  <article><h3>Clinical experience</h3><p><mark>Hospitals, clinics and roles, with years</mark></p></article>
-  <article><h3>Research and writing</h3><p><mark>Papers, chapters or articles, with links</mark></p></article>
-  <article><h3>Teaching and talks</h3><p><mark>Lectures, conferences or courses</mark></p></article>
-</div></section>
-
-<section class="band portal" id="portal"><div class="wrap">
-  <div class="top">
-    <div><h2>Appointments are made in the patient portal</h2>
-    <p>The portal is part of the practice’s electronic health record. It keeps scheduling and health information in one secure place, separate from this website.</p></div>
-    <div class="acts"><a class="btn" data-portal="new" href="#portal">I’m a new patient</a><a class="btn" data-portal="current" href="#portal">I’m a current patient</a><span id="portal-note" role="status"></span></div>
-  </div>
+<section class="how band" id="how"><div class="wrap">
+  <h2>From first click to first visit</h2>
   <ol>
-    <li><h3>Request a time</h3><p>Choose a visit in the portal. The office confirms it before it is final.</p></li>
-    <li><h3>Fill in the forms</h3><p>Complete health history and consent forms online before the visit.</p></li>
-    <li><h3>Meet Dr. Shrestha</h3><p>Follow-up visits are arranged through the same portal account.</p></li>
+    <li><h3>Pick a time</h3><p>Open the patient portal and request a visit that suits you.</p></li>
+    <li><h3>Tell us a little</h3><p>Fill in health history and consent forms online, before the day.</p></li>
+    <li><h3>Meet Dr. Shrestha</h3><p>Talk it through, <mark>in person or by video</mark>, and agree on what comes next.</p></li>
   </ol>
-  <p class="note"><mark>Steps to be matched to his EHR once we know which one he uses.</mark></p>
+</div></section>
+
+<section class="care band" id="care"><div class="wrap">
+  <h2>What we can work on together</h2>
+  <ul>
+    <li><h3>Psychiatric evaluation</h3><p>A longer first visit about symptoms, history and goals.</p></li>
+    <li><h3>Medication management</h3><p>Choosing, adjusting or stopping, with regular check-ins.</p></li>
+    <li><h3>Ongoing follow‑up</h3><p>Shorter visits that change the plan when life changes.</p></li>
+  </ul>
+  <p>First visit <mark>fee</mark>, follow-up <mark>fee</mark>. Insurance accepted: <mark>plans, or self-pay</mark>.</p>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
+  <!-- When the photo arrives, replace the <mark> with: <img src="portrait.jpg" alt="Dr. Sacheen Lal Shrestha"> -->
+  <div class="photo"><mark>Photo of Dr. Shrestha</mark></div>
+  <div>
+    <h2>Dr. Sacheen Lal Shrestha</h2>
+    <p class="big">A psychiatrist is a medical doctor who specializes in mental health, so mood, sleep, physical health and medication are looked at together.</p>
+    <ul>
+      <li>Medical school: <mark>school, year</mark></li>
+      <li>Residency: <mark>program, year</mark></li>
+      <li>Board certification: <mark>board, specialty</mark></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="work band" id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <ul>
+    <li><h3>Clinical experience</h3><p><mark>Hospitals, clinics and roles, with years</mark></p></li>
+    <li><h3>Research and writing</h3><p><mark>Papers or articles, with links</mark></p></li>
+    <li><h3>Teaching and talks</h3><p><mark>Lectures, conferences or courses</mark></p></li>
+  </ul>
+</div></section>
+
+<section class="book band" id="book"><div class="wrap">
+  <div><h2>Start with one appointment</h2>
+  <p>Booking, forms and messages all happen in the secure patient portal. Nothing private is collected on this website.</p></div>
+  <div class="acts"><a class="btn" data-portal href="#book">Set up an Appointment</a><span id="portal-note" role="status"></span></div>
 </div></section>
 </main>
 
-<footer class="band"><div class="wrap">
-  <div class="cols">
-    <section><h2>If it’s urgent</h2>
-      <p>This website and the portal are not monitored for emergencies. In the United States, call <a href="tel:911">911</a> if someone is in immediate danger.</p>
-      <p>Call or text <a href="tel:988">988</a> to reach the Suicide &amp; Crisis Lifeline, free, at any hour.</p></section>
-    <section><h2>Contact the office</h2>
-      <p>Phone <mark>office number</mark></p><p>Fax <mark>fax number</mark></p><p>Address <mark>street, city, state, ZIP</mark></p></section>
-  </div>
-  <div class="fine"><nav aria-label="Footer"><a href="#about">About</a><a href="#care">Care</a><a href="#work">Work</a><a href="#portal">Patient portal</a></nav><span>Information here is general and is not medical advice.</span></div>
+<footer><div class="wrap">
+  <p class="urgent"><strong>In an emergency, call <a href="tel:911">911</a>.</strong> For crisis support at any hour, call or text <a href="tel:988">988</a>. This site and the portal are not monitored for emergencies.</p>
+  <p class="office"><strong>Candor Psychiatry PLLC</strong><br><mark>Street, city, state</mark><br><mark>Office phone</mark></p>
+  <nav aria-label="Footer"><a href="#how">How it works</a><a href="#care">Care</a><a href="#about">About</a><a href="#work">Work</a></nav>
 </div></footer>
 
 <script>
 {
-  // Paste the links from the EHR here. If it has only one, use it for both.
-  const portal = { new: "", current: "" };
+  // Paste the booking link from the EHR between the quotes. Every appointment button will then open it.
+  const portal = "";
   for (const a of document.querySelectorAll("[data-portal]")) {
-    const url = portal[a.dataset.portal];
-    if (url) a.href = url;
-    else a.addEventListener("click", e => {
+    if (portal) a.href = portal;
+    else if (a.closest("#book")) a.addEventListener("click", e => {
       e.preventDefault();
-      document.getElementById("portal-note").textContent = "Draft: this will open his EHR portal once we have the link.";
+      document.getElementById("portal-note").textContent = "This will open the patient portal once it is connected.";
     });
   }
 }
