@@ -22,6 +22,12 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:
 .band{padding-block:clamp(64px,8vw,110px)}
 .big{font-size:20px}
 
+/* the thread that runs down the page (thread.js): above section colors, behind all content */
+main{position:relative}
+.thread{position:absolute;inset:0;display:block;pointer-events:none}
+main .wrap{position:relative;z-index:1}
+.threaded .how li::before{display:none}
+
 /* details still needed from the doctor */
 mark{background:#fff3c9;color:var(--ink);padding:1px 6px;border-radius:5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
